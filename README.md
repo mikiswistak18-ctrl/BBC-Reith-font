@@ -6,3 +6,8 @@ https://www.bbc.co.uk/branding/documents/bbcreith-v2.300.zip
 
 the website
 https://www.bbc.co.uk/branding/reith-font
+
+there are three styles:
+1. Sans
+2. Condensed (in the sans family)
+3. Serif
