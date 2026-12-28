@@ -12,4 +12,4 @@ there are three styles:
 2. Condensed (in the sans family)
 3. Serif
 
-the repository was made in December 28th 2026 (12.28.2026)
+the repository was created in December 28th 2026 (12.28.2026)
