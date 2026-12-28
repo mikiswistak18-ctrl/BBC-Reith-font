@@ -3,3 +3,6 @@ The font belongs to the British Broadcasting Corporation. Here you can download 
 
 here's the link for the font
 https://www.bbc.co.uk/branding/documents/bbcreith-v2.300.zip
+
+the website
+https://www.bbc.co.uk/branding/reith-font
