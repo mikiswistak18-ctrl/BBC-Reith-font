@@ -1,4 +1,4 @@
-# BBC-Reith-font
+# BBC Reith font
 (copyright) The font belongs to the British Broadcasting Corporation. Here you can download BBC's font
 
 here's the link for the font
