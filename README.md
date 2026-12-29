@@ -12,4 +12,6 @@ there are three styles:
 2. Condensed (in the sans family)
 3. Serif
 
+this is the version 2.300 (v2.300)
+
 the repository was created in December 28th 2026 (12.28.2026)
